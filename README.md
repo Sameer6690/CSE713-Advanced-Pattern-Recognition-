@@ -1,1 +1,1 @@
-# CSE713-Advanced-Pattern-Recognition-
+# CSE713 Advanced Pattern Recognition
